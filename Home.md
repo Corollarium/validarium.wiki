@@ -1,10 +1,14 @@
 # Validarium wiki!
 
-Validarium is a Jquery plugin for easy validation of forms. Its idea is to use HTML attributes in the tags to describe the rules (in data-rules-xxxxxx attributes), making it easy to add and even modify dynamically any validation requirements on forms. It is also somewhat compatible with Jquery Validate, making it easy to reuse code meant for Validate or to convert existing code.
+Validarium is a Jquery plugin for easy validation of forms. Its idea is to use HTML attributes in the tags to describe the rules (in data-rules-xxxxxx attributes), making it easy to add and even modify dynamically any validation requirements on forms. It is also mostly compatible with Jquery Validate, making it easy to reuse code meant for Validate or to convert existing code.
+
+# Options
+
+See [[options]].
 
 # Plugin documentation
 
-Below is the documentation of each of the validation methods supported natively by Validarium.
+Below is the documentation of each of the validation methods supported natively by Validarium. How to write a new plugin: [[newplugin]].
 
 ## Plugins executed on every key typed or click
 * [[date]]: Date
@@ -26,3 +30,4 @@ Below is the documentation of each of the validation methods supported natively 
 * [[remote]]
 
 ## Plugins executed on submit only
+* [[remoteonsubmit]]: same as [[remote]], but executed only on submit.
