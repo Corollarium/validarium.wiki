@@ -1,6 +1,6 @@
 # Description
 
-Ensures field is a valid date.
+Ensures field is a valid date. 
 
 # HTML
 
