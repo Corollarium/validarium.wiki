@@ -17,7 +17,7 @@ $(form).validarium({
 		....
 	},
 });
-``` 
+```
 
 If you have already initialized Validarium, you can do something like
 
