@@ -2,7 +2,7 @@
 
 Validarium is a Jquery plugin for easy validation of forms. Its idea is to use HTML attributes in the tags to describe the rules (in data-rules-xxxxxx attributes), making it easy to add and even modify dynamically any validation requirements on forms. It is also mostly compatible with Jquery Validate, making it easy to reuse code meant for Validate or to convert existing code.
 
-Check [[getStarted]] to learn how to use it quickly.
+Check [[get started]] to learn how to use it quickly.
 
 # Options
 
