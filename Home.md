@@ -4,6 +4,8 @@ Validarium is a Jquery plugin for easy validation of forms. Its idea is to use H
 
 Check [[get started]] to learn how to use it quickly.
 
+[[FAQ]] can help you with some common questions.
+
 # Options
 
 See [[options]].
