@@ -5,6 +5,14 @@ Easy: `$("form").validarium();` will return it. Take care because it is a list (
 var validarium = $("#myform").validarium()[0];
 ```
 
+## My form is dynamically modified. How to update validarium checks?
+Easy: 
+
+```
+var validarium = $("#myform").validarium()[0].updateElementList();`;
+```
+
+
 ## How do I get my callback called on form submission?
 Use `settings.submitHandler`, which is called just after validation:
 
