@@ -9,7 +9,7 @@ var validarium = $("#myform").validarium()[0];
 Easy: 
 
 ```
-var validarium = $("#myform").validarium()[0].updateElementList();`;
+var validarium = $("#myform").validarium()[0].updateElementList();
 ```
 
 
