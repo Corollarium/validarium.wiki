@@ -29,6 +29,8 @@ Below is the documentation of each of the validation methods supported natively 
 * [[regexp]]: regular expression validation
 * [[required]]: required field
 * [[url]]: url 
+* [[cpf]]: Validates the Brazillian CPF number.  
+* [[url]]: alidates the Brazillian CNPJ number. 
 
 ## Plugins executed on blur/focus out
 * [[remote]]
